@@ -1,0 +1,39 @@
+# Manual testing
+
+## Scenario
+
+### Issues page
+ 1.  Login with **jsmith**.
+ 2.  Show **Administration - Plugins** and check the version.
+ 3.  Show **Issues** page of eCookbook project.
+ 4.  Click **XLSX link**.
+ 5.  Click **Export button** and check to success exporting.
+ 6.  Click a link of issue number on exported file and check to open that issue on browser.
+ 7.  Change **Status** to **closed**.
+ 8.  Click **XLSX link**.
+ 9.  Select **All columns, Description, Last notes**, and click **Export button**.  
+     After that, Check to success exporting.
+
+### Spent time page
+ 1.  Login with **jsmith**.
+ 2.  Show **Spent time** page of eCookbook project.  
+     Then already **Details tab** is selected.
+ 3.  Click **XLSX link**.
+ 4.  Click **Export button** and check to success exporting.
+ 5.  Add **User** filter of **Redmine Admin**.
+ 6.  Click **XLSX link**.
+ 7.  Select **All columns**, and click **Export button**.  
+     After that, Check to success exporting.
+ 8.  Select **Report tab** and add **Project**.
+ 9.  Click **XLSX link** and check to success exporting.
+
+ ### Users page
+  1.  Check **NOT** to be able to access **(redmine url)/users.xlsx** by direct url.
+  2.  Login with **admin**.
+  3.  Show **Administration - Users**.
+  4.  Click **XLSX link** and check to success exporting.
+  5.  Change **Status** to **locked**.
+  6.  Click **XLSX link** and check to success exporting.
+
+  ## Translations
+   * with setting of Japanese.
