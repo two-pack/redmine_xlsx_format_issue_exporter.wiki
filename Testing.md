@@ -39,5 +39,15 @@
   6.  Change **Status** to **locked**.
   7.  Click **XLSX link** and check to success exporting.
 
-  ## Translations
+ ### Projects page
+  1.  Login with **jsmith**.
+  4.  Show **Projects**.
+  5.  Click **Options - List** and click **Apply**.
+  5.  Click **XLSX link** and check to success exporting.
+  6.  Sort by **Name**.
+  6.  Click **XLSX link**.
+  7.  Select **All columns**, and click **Export button**.  
+      After that, Check to success exporting.
+
+ ## Translations
    * with setting of Japanese.
