@@ -2,16 +2,19 @@
 
 ## Scenario
 
+### Plugin Infomation
+ 1.  Login with **admin**.
+ 2.  Show **Administration - Plugins** and check the version.
+
 ### Issues page
  1.  Login with **jsmith**.
- 2.  Show **Administration - Plugins** and check the version.
- 3.  Show **Issues** page of eCookbook project.
- 4.  Click **XLSX link**.
- 5.  Click **Export button** and check to success exporting.
- 6.  Click a link of issue number on exported file and check to open that issue on browser.
- 7.  Change **Status** to **closed**.
- 8.  Click **XLSX link**.
- 9.  Select **All columns, Description, Last notes**, and click **Export button**.  
+ 2.  Show **Issues** page of eCookbook project.
+ 3.  Click **XLSX link**.
+ 4.  Click **Export button** and check to success exporting.
+ 5.  Click a link of issue number on exported file and check to open that issue on browser.
+ 6.  Change **Status** to **closed**.
+ 7.  Click **XLSX link**.
+ 8.  Select **All columns, Description, Last notes**, and click **Export button**.  
      After that, Check to success exporting.
 
 ### Spent time page
