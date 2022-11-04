@@ -31,12 +31,13 @@
  9.  Click **XLSX link** and check to success exporting.
 
  ### Users page
-  1.  Check **NOT** to be able to access **(redmine url)/users.xlsx** by direct url.
-  2.  Login with **admin**.
-  3.  Show **Administration - Users**.
-  4.  Click **XLSX link** and check to success exporting.
-  5.  Change **Status** to **locked**.
-  6.  Click **XLSX link** and check to success exporting.
+  1.  Login with **jsmith**.
+  2.  Check **NOT** to be able to access **(redmine url)/users.xlsx** by direct url.
+  3.  Login with **admin**.
+  4.  Show **Administration - Users**.
+  5.  Click **XLSX link** and check to success exporting.
+  6.  Change **Status** to **locked**.
+  7.  Click **XLSX link** and check to success exporting.
 
   ## Translations
    * with setting of Japanese.
